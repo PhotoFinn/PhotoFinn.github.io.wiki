@@ -1,1 +1,1 @@
-Welcome to the PhotoFinn.github.io wiki!
+See the Guides & Resources page on the right hand side.
